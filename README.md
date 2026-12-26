@@ -161,22 +161,25 @@ learning management functionality.
 
 ## 📊 GitHub Statistics
 
-```{=html}
 <p align="center">
-```
-`<img src="https://github-readme-stats.vercel.app/api?username=abhishekshukladev&show_icons=true&theme=tokyonight&hide_border=true" alt="Abhishek's GitHub Stats" />`{=html}
-```{=html}
+  <img src="https://github-readme-stats.vercel.app/api?username=abhishekshukladev&show_icons=true&theme=tokyonight&hide_border=true" alt="Abhishek's GitHub Stats" />
 </p>
-```
-```{=html}
+
 <p align="center">
-```
-`<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekshukladev&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />`{=html}
-```{=html}
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekshukladev&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
-```
-```{=html}
+
 <p align="center">
+  <img src="https://streak-stats.demolab.com?user=abhishekshukladev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=abhishekshukladev&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+</p>
 ```
 `<img src="https://streak-stats.demolab.com?user=abhishekshukladev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />`{=html}
 ```{=html}
